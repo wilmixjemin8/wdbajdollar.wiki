@@ -1,10 +1,12 @@
 Welcome to the wdbajdollar wiki!
 ==================================
 
+# wdbajdollar
+==============
 
-WDBAJ$ is invented in WEB2.0 Technology at year 2014 by wilmix jemin j.
+WDBAJ$ is invented in JDollar Programming Language at year 2014 by wilmix jemin j.
 
-WDBAJ$ is used in cloud computing.
+WDBAJ$ is used in remote  database  services.
 
 It is a remote database to connect to any program or J$ program or saucer , etc.
 
@@ -26,7 +28,7 @@ ADVANTAGES
    4.it  is  used   in cloud  computing
 
    5.it  is  used in    banking  and  insurance projects  and  with all
-WSIT  Technologies.
+WRIT P.L.
 
    6.it  provides   encryption ,  deencryption ,etc
 
@@ -73,4 +75,9 @@ SYNTAX
 
 
 
-Note:  This   Database and  tutorial  is  under  construction....
+Note: About  Wdbajdollar is  briefly mentioned  in tutorial not here.
+
+Note:
+--------
+wdbajdollar-Version1   is   already released   in google code  and  wdbajdollar-version2
+consists  improved  advantages  with  wdbajdollarv.2
